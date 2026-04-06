@@ -1,0 +1,7 @@
+build/
+.buildcache
+app
+app.exe
+buildtool
+buildtool.exe
+deltabuild.exe
